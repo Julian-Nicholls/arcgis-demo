@@ -1,4 +1,4 @@
-export const ORIGIN = "https://arcgisdemo.apiariavera.com";
+export const ORIGIN = "https://arcgisdemo.apiariavera.ca";
 
 export const expectedLayers = [
   { id: 6, name: "Parks - County", geometryType: "esriGeometryPolygon", fields: ["Name", "Address", "Class"] },

@@ -14,7 +14,7 @@ const initialVisibility = Object.fromEntries(
 
 const apiKey = import.meta.env.VITE_ARCGIS_API_KEY?.trim();
 const useEsriBasemap = Boolean(apiKey) && (
-  import.meta.env.DEV || window.location.hostname === "arcgisdemo.apiariavera.com"
+  import.meta.env.DEV || window.location.hostname === "arcgisdemo.apiariavera.ca"
 );
 
 function buildLayer(id: LayerId): FeatureLayer {
